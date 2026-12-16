@@ -1,3 +1,6 @@
+#Contains
+THis repository contains both the blurring script for deidentification (more details below) and the data generated from the videos.
+
 # Video Face Anonymization
 
 A short Python script that anonymizes people in video recordings by detecting
