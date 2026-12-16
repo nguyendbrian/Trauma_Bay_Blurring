@@ -1,4 +1,4 @@
-#Contains
+# Contains
 THis repository contains both the blurring script for deidentification (more details below) and the data generated from the videos.
 
 # Video Face Anonymization
