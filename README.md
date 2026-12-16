@@ -1,5 +1,5 @@
 # Contains
-This repository contains both the blurring script for deidentification (more details below) and the data generated from the videos (Pyschosocial_Communication_raw_Coding.xlsx).
+This repository contains both the blurring script for video deidentification (more details below) and the data generated from the videos (Pyschosocial_Communication_raw_Coding.xlsx).
 
 # Video Face Anonymization
 
