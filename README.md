@@ -45,7 +45,3 @@ mosaic — adjust either value to trade speed for accuracy or strength.
 Only faces are obscured. Other identifying features (tattoos, badges, clothing,
 background, audio) are not removed, and heavily occluded, profile, or fast-moving
 faces may be missed — review output before sharing sensitive data.
-
-## License
-
-Add a license (e.g. MIT) so the code can be reused.
